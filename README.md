@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg?v=2" width="100%" alt="Chetna Sharma, GTM engineer: open-source agent skills for AEO, SEO, Google Ads, Meta Ads, conversion and creative"></p>
+<p align="center"><img src="assets/hero-gtm.svg" width="100%" alt="Chetna Sharma, GTM engineer: open-source agent skills for AEO, SEO, Google Ads, Meta Ads, conversion and creative"></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/pengirlchetna/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
