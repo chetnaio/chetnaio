@@ -1,16 +1,33 @@
-<p align="center"><img src="assets/hero-gtm.svg" width="100%" alt="Chetna Sharma, GTM engineer: open-source agent skills for AEO, SEO, Google Ads, Meta Ads, conversion and creative"></p>
+<p align="center"><img src="assets/hero-gtm2.svg" width="100%" alt="Chetna Sharma, GTM Lead at Runable, ex-Bulba (6.3K to 250K MRR): open-source agent skills for AEO, SEO, Google Ads, Meta Ads, conversion and creative"></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/pengirlchetna/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://x.com/pengirlchetna"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="mailto:pengirlchetna@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://github.com/pengirlchetna/growth-skills"><img src="https://img.shields.io/badge/install-growth--skills-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Install growth-skills"></a>
 </p>
 
-### hey, i'm chetna. i'm an independent GTM engineer.
+### hey, i'm chetna. GTM Lead at [Runable](https://runable.com), used by 2M+ people worldwide.
 
-I build the go-to-market stack as **open-source agent skills**: small, tested playbooks that Claude, Cursor, Codex or any agent can run on real accounts. AEO, SEO, Google Ads, Meta Ads, conversion and creative.
+Before Runable I was Head of Growth at **Bulba**, where I joined as the **sole growth hire and scaled MRR from $6.3K to $250K** (40x), first solo, then leading a 4-person growth team. Before that I ran **$3.7M a year in ad spend** with a 7-person team at KIT Global.
 
-Most GTM advice is a list of 40 best practices. My skills end with **one read and one move**, label every number by where it came from, and leave the launch button to a person. If it won't survive a CFO meeting, it doesn't ship.
+I build GTM like an engineer: signal-based outbound, paid acquisition, SEO, AEO and creative, wired together with agents and Python. What works on real accounts becomes an **open-source agent skill** here, one that ends with one read and one move, labels every number by its source and leaves the launch button to a person. If it won't survive a CFO meeting, it doesn't ship.
+
+<br>
+
+## 📈 Track record
+
+| Where | Result |
+|---|---|
+| **Bulba** · Head of Growth | $6.3K → $250K MRR (40x) as sole growth hire, then growth team lead |
+| **Bulba** · outbound | Instagram DM system across 30 accounts: 10% reply, 87% of replies booked, 8.7% cold-to-demo, 10-12 demos a day |
+| **Bulba** · outbound | Signal-based pipeline (hiring signals + Meta Ad Library data): 1,200 personalised emails a day |
+| **Bulba** · paid | CPL cut from £56 to £15 in 4 days across Meta, LinkedIn, Google and Bing (300+ creatives, 78 audiences) |
+| **Bulba** · SEO | Site SEO quality score 7 → 87 in 2 weeks with an automated daily content pipeline |
+| **Bulba** · creators | 73K+ creators grown organically for a marketplace serving 1,600+ DTC brands |
+| **KIT Global** · Sr. Marketing & Lead Gen Manager | $2M pipeline ($750K closed-won), CPL $57 → $2 in 4 months on $3.7M yearly spend |
+| **Desai Foundation** | #PledgeYourPeriod creator campaign: 3M+ organic reach on zero paid spend |
+| **Consulting** · 27+ brands | Growth systems for B2B, DTC and SaaS brands incl. Token.com and OTT Play; founder brands featured on TEDx and Forbes |
 
 <br>
 
@@ -72,8 +89,8 @@ Paid social runs on creative, so I build that side as code too.
 
 <br>
 
-## 🤝 Work with me
+## 🤝 Say hi
 
-I help GTM and growth teams put agents on real work: AEO and AI-search audits, paid-ads diagnostics, programmatic SEO, and custom agent skills for your own stack. Message me on [LinkedIn](https://www.linkedin.com/in/pengirlchetna/) or [X](https://x.com/pengirlchetna).
+Talk to me about GTM engineering, signal-based outbound, AEO and AI search, paid acquisition or building agent skills for a growth team: [LinkedIn](https://www.linkedin.com/in/pengirlchetna/) · [X](https://x.com/pengirlchetna) · [email](mailto:pengirlchetna@gmail.com).
 
-<sub>GTM engineering · answer engine optimization (AEO) · generative engine optimization (GEO) · AI search visibility · technical SEO · Google Ads · Meta Ads · CRO · Claude skills · agent skills · AI UGC</sub>
+<sub>GTM engineer · GTM lead · head of growth · GTM engineering · signal-based outbound · answer engine optimization (AEO) · generative engine optimization (GEO) · AI search visibility · technical SEO · Google Ads · Meta Ads · CRO · Claude skills · agent skills · AI UGC</sub>
