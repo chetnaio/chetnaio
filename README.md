@@ -1,6 +1,7 @@
-<h1 align="center">Chetna Sharma · GTM Engineer</h1>
+<h1 align="center">Sue me if my GTM won't survive a CFO meeting ;)</h1>
+<p align="center"><b>Chetna Sharma</b> · GTM Engineer</p>
 
-<p align="center"><img src="assets/light/hero.svg" width="100%" alt="Chetna Sharma, GTM engineer: Sue me if my GTM won't survive a CFO meeting ;)"></p>
+<p align="center"><img src="assets/light/hero.svg" width="100%" alt="Chetna Sharma, GTM engineer: Good marketing doesn't trot. Ship it Monday, prove it by Friday."></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/pengirlchetna/"><img src="https://img.shields.io/badge/LinkedIn-FBFAF7?style=flat-square&logo=linkedin&logoColor=A03A22" alt="LinkedIn"></a>

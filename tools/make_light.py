@@ -45,8 +45,8 @@ save("hero", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" w
 <g clip-path="url(#c)">
 <image href="{hero}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>
 {dust(70, 0, 760, 380, 640, -60)}
-<text x="58" y="150" font-family="{SERIF}" font-size="60" fill="{INK}">Sue me if my GTM won't</text>
-<text x="58" y="222" font-family="{SERIF}" font-size="60" fill="{INK}">survive a CFO meeting <tspan fill="{RUST}">;)</tspan></text>
+<text x="58" y="140" font-family="{SERIF}" font-size="62" fill="{INK}">Good marketing doesn't trot.</text>
+<text x="58" y="214" font-family="{SERIF}" font-size="62" fill="{INK}">Ship it Monday, <tspan fill="{RUST}" font-style="italic">prove it by Friday.</tspan></text>
 </g>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="22" fill="none" stroke="{LINE}"/>
 </svg>''')
