@@ -62,7 +62,7 @@ Open-source agent skills for Claude, Cursor, Codex and Runable. Tap one, install
 npx skills add pengirlchetna/gtm-engineering-skills
 ```
 
-Also building: [script-to-screen](https://github.com/pengirlchetna/script-to-screen) (product UI rendered as video, no screen recording) · [video-editing-skills](https://github.com/pengirlchetna/video-editing-skills) · [broll-vault](https://pengirlchetna.github.io/broll-vault/) (1,386 free b-roll clips, SFX and music beds).
+Also building: [script-to-screen](https://github.com/pengirlchetna/script-to-screen) (product UI rendered as video, no screen recording) · [creator-radar](https://github.com/pengirlchetna/creator-radar) (viral hooks and outlier videos from X, Instagram and YouTube creators) · [broll-vault](https://pengirlchetna.github.io/broll-vault/) (1,386 free b-roll clips, SFX and music beds).
 
 <p align="center"><img src="assets/light/divider.svg" width="100%" alt=""></p>
 
