@@ -228,6 +228,6 @@ Paid social runs on creative, so I build that side as code too.
 
 Talk to me about GTM engineering, signal-based outbound, AEO and AI search, paid acquisition or building agent skills for a growth team: [LinkedIn](https://www.linkedin.com/in/pengirlchetna/) · [X](https://x.com/pengirlchetna) · [email](mailto:pengirlchetna@gmail.com).
 
-<p align="center"><img src="assets/live/footer.svg" width="100%" alt="Thanks for scrolling this far"></p>
+<p align="center"><img src="assets/live/finale.svg" width="100%" alt="You made it to the end: a bronze statue sits on a patina-blue star map under a moving night sky, holding a glowing blue star"></p>
 
 <sub>GTM engineer · GTM lead · head of growth · GTM engineering · signal-based outbound · answer engine optimization (AEO) · generative engine optimization (GEO) · AI search visibility · technical SEO · Google Ads · Meta Ads · CRO · Claude skills · agent skills · AI UGC</sub>

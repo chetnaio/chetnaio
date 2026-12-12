@@ -252,3 +252,47 @@ for i in range(26):
     x = 40 + i * 32.8
     body.append(f'<circle cx="{x:.0f}" cy="100" r="2.5" fill="url(#ac)"><animate attributeName="cy" values="100;92;100" dur="1.6s" begin="{i*0.08:.2f}s" repeatCount="indefinite"/></circle>')
 save("footer.svg", frame(W, H, "\n".join(body)))
+
+# 9. statue finale (original artwork, assets/footer/statue.jpg) -----------------
+import base64, random as _r
+W, H = 1280, 725
+b64 = base64.b64encode(open(os.path.join(os.path.dirname(OUT), "footer", "statue.jpg"), "rb").read()).decode()
+rnd = _r.Random(42)
+tw = []
+for _ in range(70):  # extra twinkles over the painted sky
+    x, y = rnd.uniform(0, W), rnd.uniform(0, 330)
+    if 330 < x < 960 and y > 40: continue  # keep off the statue
+    d = rnd.uniform(1.8, 4.5); r = rnd.uniform(0.7, 1.6)
+    tw.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r:.1f}" fill="#FFF3DD" opacity="0"><animate attributeName="opacity" values="0;0.95;0" dur="{d:.1f}s" begin="{rnd.uniform(0,d):.1f}s" repeatCount="indefinite"/></circle>')
+drift = "".join(f'<circle cx="{rnd.uniform(0,W):.0f}" cy="{rnd.uniform(0,300):.0f}" r="{rnd.uniform(0.5,1.1):.1f}" fill="#CFE0E8" opacity="{rnd.uniform(0.3,0.7):.2f}"/>' for _ in range(90))
+SANS_ = SANS
+fin = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{SANS_}">
+<style>
+.up{{opacity:0;animation:up 1.2s ease-out forwards}} .u2{{animation-delay:.5s}} .u3{{animation-delay:1s}}
+@keyframes up{{from{{opacity:0;transform:translateY(14px)}}to{{opacity:1;transform:none}}}}
+</style>
+<defs>
+<clipPath id="c"><rect width="{W}" height="{H}" rx="18"/></clipPath>
+<radialGradient id="orb"><stop offset="0" stop-color="#E6F6FF"/><stop offset="0.25" stop-color="#7CC4E8" stop-opacity="0.9"/><stop offset="1" stop-color="#2E6478" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.7" stop-color="#030202" stop-opacity="0"/><stop offset="1" stop-color="#030202" stop-opacity="0.92"/></linearGradient>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E3B98A"/><stop offset="1" stop-color="#7CC4E8"/></linearGradient>
+<linearGradient id="shoot2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.95"/></linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<g><image href="data:image/jpeg;base64,{b64}" xlink:href="data:image/jpeg;base64,{b64}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>
+<animateTransform attributeName="transform" type="scale" values="1;1.035;1" dur="24s" repeatCount="indefinite" additive="sum"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;-22 -10;0 0" dur="24s" repeatCount="indefinite" additive="sum"/></g>
+<g><g>{drift}</g><g transform="translate({W} 0)">{drift}</g><animateTransform attributeName="transform" type="translate" from="0 0" to="-{W} 0" dur="140s" repeatCount="indefinite"/></g>
+{"".join(tw)}
+<circle cx="467" cy="190" r="34" fill="url(#orb)"><animate attributeName="r" values="26;40;26" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="467" cy="190" r="3.2" fill="#FFFFFF"/>
+<g opacity="0"><line x1="0" y1="0" x2="130" y2="0" stroke="url(#shoot2)" stroke-width="2" stroke-linecap="round" transform="rotate(158)"/>
+<animateTransform attributeName="transform" type="translate" values="1180 40;860 170" dur="1.1s" begin="2s;sh.end+6s" id="sh"/>
+<animate attributeName="opacity" values="0;1;0" dur="1.1s" begin="2s;sh.end+6s"/></g>
+<rect width="{W}" height="{H}" fill="url(#fade)"/>
+<text class="up" x="1220" y="78" text-anchor="end" font-size="34" font-weight="800" fill="url(#tg)">you made it to the end ✦</text>
+<text class="up u2" x="1220" y="110" text-anchor="end" font-size="17" fill="#EDE4D6">now go build GTM that survives the CFO meeting</text>
+<text class="up u3" x="640" y="700" text-anchor="middle" font-family="{MONO}" font-size="14" fill="#CFC5B8" letter-spacing="1">steal a skill · star a repo · say hi, i reply to every message</text>
+</g>
+</svg>'''
+save("finale.svg", fin)
