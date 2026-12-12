@@ -43,10 +43,12 @@ hero = b64("assets/light/src/hero.png", 1600, 72)
 save("hero", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
 <defs><clipPath id="c"><rect width="{W}" height="{H}" rx="22"/></clipPath>
 <linearGradient id="veil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EEF1F3" stop-opacity=".92"/><stop offset=".55" stop-color="#EEF1F3" stop-opacity=".35"/><stop offset="1" stop-color="#EEF1F3" stop-opacity="0"/></linearGradient>
+<linearGradient id="vf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="vm"><rect width="{W}" height="420" fill="url(#vf)"/></mask>
 <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
 <g clip-path="url(#c)">
 <image href="{hero}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>
-<rect width="{W}" height="330" fill="url(#veil)"/>
+<rect width="{W}" height="420" fill="url(#veil)" mask="url(#vm)"/>
 {dust(70, 0, 760, 380, 640, -60)}
 <g font-family="{SANS}">
 <circle cx="64" cy="70" r="6" fill="{RUST}"><animate attributeName="r" values="6;8.5;6" dur="2.4s" repeatCount="indefinite"/></circle>
