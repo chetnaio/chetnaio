@@ -41,24 +41,13 @@ def dust(n, x0, x1, y0, y1, dx, color="#C9B48F"):
 W, H = 1280, 726
 hero = b64("assets/light/src/hero.png", 1600, 72)
 save("hero", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
-<defs><clipPath id="c"><rect width="{W}" height="{H}" rx="22"/></clipPath>
-<linearGradient id="veil" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#EEF1F3" stop-opacity=".92"/><stop offset=".55" stop-color="#EEF1F3" stop-opacity=".35"/><stop offset="1" stop-color="#EEF1F3" stop-opacity="0"/></linearGradient>
-<linearGradient id="vf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
-<mask id="vm"><rect width="{W}" height="420" fill="url(#vf)"/></mask>
-<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<defs><clipPath id="c"><rect width="{W}" height="{H}" rx="22"/></clipPath></defs>
 <g clip-path="url(#c)">
 <image href="{hero}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid slice"/>
-<rect width="{W}" height="420" fill="url(#veil)" mask="url(#vm)"/>
 {dust(70, 0, 760, 380, 640, -60)}
-<g font-family="{SANS}">
-<circle cx="64" cy="70" r="6" fill="{RUST}"><animate attributeName="r" values="6;8.5;6" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="82" y="76" font-size="17" letter-spacing="3" fill="{INK}" font-weight="600">CHETNA SHARMA  ·  GTM ENGINEER</text>
-<text x="58" y="160" font-family="{SERIF}" font-size="58" fill="{INK}">Sue me if my GTM won't</text>
-<text x="58" y="228" font-family="{SERIF}" font-size="58" fill="{INK}">survive a CFO meeting <tspan fill="{RUST}">;)</tspan></text>
-<rect x="-300" y="110" width="240" height="140" fill="url(#sh)" transform="skewX(-18)"><animate attributeName="x" values="-300;-300;1100" keyTimes="0;.7;1" dur="7s" repeatCount="indefinite"/></rect>
-<text x="60" y="280" font-size="21" fill="#3C3833">GTM Lead at Runable · ex Head of Growth at Bulba ($6.5K → $250K MRR)</text>
-<text x="60" y="310" font-size="21" fill="#3C3833">I turn what works on real accounts into open-source agent skills.</text>
-</g></g>
+<text x="58" y="150" font-family="{SERIF}" font-size="60" fill="{INK}">Sue me if my GTM won't</text>
+<text x="58" y="222" font-family="{SERIF}" font-size="60" fill="{INK}">survive a CFO meeting <tspan fill="{RUST}">;)</tspan></text>
+</g>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="22" fill="none" stroke="{LINE}"/>
 </svg>''')
 
@@ -95,19 +84,13 @@ packs = [
  ("growth-skills", "Growth (all-in-one)", "AEO, SEO, Google, Meta and CRO", "in a single install.", "one install", "★"),
 ]
 for repo, title, l1, l2, chip, glyph in packs:
-    cwid = len(chip) * 8.6 + 24
-    save(f"pack-{repo}", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210">
-<rect x=".5" y=".5" width="619" height="209" rx="18" fill="{PAPER}" stroke="{LINE}"/>
-<circle cx="52" cy="56" r="24" fill="#F4E3DC"/><text x="52" y="64" text-anchor="middle" font-family="{SANS}" font-size="22" font-weight="700" fill="{RUST}">{glyph}</text>
-<text x="90" y="50" font-family="{SANS}" font-size="13" letter-spacing="2" fill="{MUTED}">SKILL PACK</text>
-<text x="90" y="76" font-family="{SERIF}" font-size="27" fill="{INK}">{esc(title)}</text>
-<rect x="{592-cwid}" y="30" width="{cwid}" height="28" rx="14" fill="none" stroke="{LINE}"/>
-<text x="{592-cwid/2}" y="49" text-anchor="middle" font-family="{SANS}" font-size="14" fill="{INK}">{chip}</text>
-<text x="28" y="122" font-family="{SANS}" font-size="17" fill="#45403A">{esc(l1)}</text>
-<text x="28" y="146" font-family="{SANS}" font-size="17" fill="#45403A">{esc(l2)}</text>
-<line x1="28" y1="168" x2="592" y2="168" stroke="{LINE}"/>
-<text x="28" y="192" font-family="{MONO}" font-size="13.5" fill="{MUTED}">npx skills add pengirlchetna/<tspan fill="{RUST}">{repo}</tspan></text>
-<circle cx="584" cy="188" r="4" fill="{RUST}"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+    save(f"pack-{repo}", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" width="620" height="190">
+<rect x=".5" y=".5" width="619" height="189" rx="16" fill="#FFFFFF" stroke="{LINE}"/>
+<text x="32" y="58" font-family="{SERIF}" font-size="28" fill="{INK}">{esc(title)}</text>
+<text x="588" y="56" text-anchor="end" font-family="{SANS}" font-size="15" fill="{MUTED}">{chip}</text>
+<text x="32" y="98" font-family="{SANS}" font-size="17" fill="#4A453F">{esc(l1)}</text>
+<text x="32" y="122" font-family="{SANS}" font-size="17" fill="#4A453F">{esc(l2)}</text>
+<text x="32" y="160" font-family="{MONO}" font-size="13.5" fill="{MUTED}">npx skills add pengirlchetna/<tspan fill="{RUST}">{repo}</tspan></text>
 </svg>''')
 
 # 4. divider ---------------------------------------------------------------------

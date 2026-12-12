@@ -1,6 +1,6 @@
 <h1 align="center">Chetna Sharma · GTM Engineer</h1>
 
-<p align="center"><img src="assets/light/hero.svg" width="100%" alt="Chetna Sharma, GTM engineer and GTM Lead at Runable. Sue me if my GTM won't survive a CFO meeting ;)"></p>
+<p align="center"><img src="assets/light/hero.svg" width="100%" alt="Chetna Sharma, GTM engineer: Sue me if my GTM won't survive a CFO meeting ;)"></p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/pengirlchetna/"><img src="https://img.shields.io/badge/LinkedIn-FBFAF7?style=flat-square&logo=linkedin&logoColor=A03A22" alt="LinkedIn"></a>
