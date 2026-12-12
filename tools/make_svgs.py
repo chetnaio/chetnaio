@@ -7,7 +7,7 @@ os.makedirs(OUT, exist_ok=True)
 
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-BG1, BG2, IND, CYA, ORA, TXT, MUT = "#060504", "#120D0A", "#A8774C", "#E9D2A6", "#D9733A", "#F3ECE2", "#9C9187"
+BG1, BG2, IND, CYA, ORA, TXT, MUT = "#060504", "#120D0A", "#A8774C", "#6FA3B5", "#D9733A", "#F3ECE2", "#9C9187"
 GRN, PNK = "#A9B48A", "#C98B7A"
 esc = html.escape
 

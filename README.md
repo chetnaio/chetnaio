@@ -3,10 +3,10 @@
 <p align="center"><img src="assets/live/terminal-tagline.svg" width="100%" alt="whoami: GTM engineer. now: building GTM agents at Runable. last job: Bulba, $6.3K to $250K MRR. ships: 32 open-source skills."></p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/pengirlchetna/"><img src="https://img.shields.io/badge/LinkedIn-1C1510?style=for-the-badge&logo=linkedin&logoColor=E9D2A6" alt="LinkedIn"></a>
-<a href="https://x.com/pengirlchetna"><img src="https://img.shields.io/badge/X-1C1510?style=for-the-badge&logo=x&logoColor=E9D2A6" alt="X"></a>
-<a href="mailto:pengirlchetna@gmail.com"><img src="https://img.shields.io/badge/Email-1C1510?style=for-the-badge&logo=gmail&logoColor=E9D2A6" alt="Email"></a>
-<a href="https://github.com/pengirlchetna/growth-skills"><img src="https://img.shields.io/badge/install-growth--skills-A8774C?style=for-the-badge&logo=github&logoColor=white" alt="Install growth-skills"></a>
+<a href="https://www.linkedin.com/in/pengirlchetna/"><img src="https://img.shields.io/badge/LinkedIn-1C1510?style=for-the-badge&logo=linkedin&logoColor=6FA3B5" alt="LinkedIn"></a>
+<a href="https://x.com/pengirlchetna"><img src="https://img.shields.io/badge/X-1C1510?style=for-the-badge&logo=x&logoColor=6FA3B5" alt="X"></a>
+<a href="mailto:pengirlchetna@gmail.com"><img src="https://img.shields.io/badge/Email-1C1510?style=for-the-badge&logo=gmail&logoColor=6FA3B5" alt="Email"></a>
+<a href="https://github.com/pengirlchetna/growth-skills"><img src="https://img.shields.io/badge/install-growth--skills-2E6478?style=for-the-badge&logo=github&logoColor=white" alt="Install growth-skills"></a>
 <img src="https://komarev.com/ghpvc/?username=pengirlchetna&label=profile%20views&color=D9733A&style=for-the-badge" alt="profile views">
 </p>
 

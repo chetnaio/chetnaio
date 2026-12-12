@@ -3,7 +3,7 @@ so the cards on the page read as one night sky."""
 import random
 SKY1, SKY2 = "#030202", "#0E0A07"
 LAYERS = [  # (px per star area, radius range, opacity range, drift px/s, colour)
-    (2400, (0.35, 0.75), (0.3, 0.65), 3, "#E8E2D8"),
+    (2400, (0.35, 0.75), (0.3, 0.65), 3, "#CFE0E8"),
     (6500, (0.6, 1.05), (0.45, 0.8), 7, "#FFFFFF"),
     (26000, (0.9, 1.5), (0.7, 1.0), 13, "#FFE6C2"),
 ]
@@ -11,7 +11,7 @@ LAYERS = [  # (px per star area, radius range, opacity range, drift px/s, colour
 def sky_defs():
     return (f'<linearGradient id="sky" x1="0" y1="0" x2="0.4" y2="1"><stop offset="0" stop-color="{SKY1}"/><stop offset="1" stop-color="{SKY2}"/></linearGradient>'
             '<radialGradient id="neb1" cx="0.18" cy="0.25" r="0.55"><stop offset="0" stop-color="#7A5232" stop-opacity="0.28"/><stop offset="1" stop-color="#7A5232" stop-opacity="0"/></radialGradient>'
-            '<radialGradient id="neb2" cx="0.85" cy="0.8" r="0.5"><stop offset="0" stop-color="#5A3A26" stop-opacity="0.22"/><stop offset="1" stop-color="#5A3A26" stop-opacity="0"/></radialGradient>'
+            '<radialGradient id="neb2" cx="0.85" cy="0.8" r="0.5"><stop offset="0" stop-color="#2E6478" stop-opacity="0.3"/><stop offset="1" stop-color="#2E6478" stop-opacity="0"/></radialGradient>'
             '<linearGradient id="shoot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.9"/></linearGradient>')
 
 def sky(w, h, seed=7, shooting=True):
