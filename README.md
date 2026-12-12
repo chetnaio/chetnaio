@@ -1,6 +1,3 @@
-<h1 align="center">Sue me if my GTM won't survive a CFO meeting ;)</h1>
-<p align="center"><b>Chetna Sharma</b> · GTM Engineer</p>
-
 <p align="center"><img src="assets/light/hero.svg" width="100%" alt="Chetna Sharma, GTM engineer: One marketer and a few agents can outrun a whole team."></p>
 
 <p align="center">
