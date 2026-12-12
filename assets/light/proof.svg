@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200">
+<defs><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cc"><rect x="0" width="404" height="200" rx="18"/><rect x="438" width="404" height="200" rx="18"/><rect x="876" width="404" height="200" rx="18"/></clipPath></defs>
+<g transform="translate(0,0)"><rect x=".5" y=".5" width="403" height="199" rx="18" fill="#FBFAF7" stroke="#DCD5C9"/>
+<text x="28" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2" fill="#6E675E">BULBA</text>
+<rect x="327" y="26" width="49" height="28" rx="14" fill="#F4E3DC"/>
+<text x="351.5" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A03A22">40x</text>
+<text x="28" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#1D1B18">$6.5K → $250K</text>
+<text x="28" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6E675E">MRR at Bulba, as the only growth hire</text></g><g transform="translate(438,0)"><rect x=".5" y=".5" width="403" height="199" rx="18" fill="#FBFAF7" stroke="#DCD5C9"/>
+<text x="28" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2" fill="#6E675E">RUNABLE</text>
+<rect x="327" y="26" width="49" height="28" rx="14" fill="#F4E3DC"/>
+<text x="351.5" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A03A22">now</text>
+<text x="28" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#1D1B18">2M+</text>
+<text x="28" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6E675E">people use Runable, where I lead GTM</text></g><g transform="translate(876,0)"><rect x=".5" y=".5" width="403" height="199" rx="18" fill="#FBFAF7" stroke="#DCD5C9"/>
+<text x="28" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2" fill="#6E675E">KIT GLOBAL</text>
+<rect x="246" y="26" width="130" height="28" rx="14" fill="#F4E3DC"/>
+<text x="311.0" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A03A22">CPL $57 → $2</text>
+<text x="28" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="50" fill="#1D1B18">$3.7M</text>
+<text x="28" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#6E675E">a year in ad spend I ran at KIT Global</text></g>
+<g clip-path="url(#cc)"><rect x="-400" y="0" width="180" height="200" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-400;-400;1500" keyTimes="0;.6;1" dur="8s" repeatCount="indefinite"/></rect></g>
+</svg>

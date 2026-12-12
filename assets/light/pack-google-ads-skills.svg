@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210">
+<rect x=".5" y=".5" width="619" height="209" rx="18" fill="#FBFAF7" stroke="#DCD5C9"/>
+<circle cx="52" cy="56" r="24" fill="#F4E3DC"/><text x="52" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#A03A22">G</text>
+<text x="90" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#6E675E">SKILL PACK</text>
+<text x="90" y="76" font-family="Georgia, 'Times New Roman', serif" font-size="27" fill="#1D1B18">Google Ads</text>
+<rect x="499.2" y="30" width="92.8" height="28" rx="14" fill="none" stroke="#DCD5C9"/>
+<text x="545.6" y="49" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1D1B18">7 skills</text>
+<text x="28" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#45403A">Audits, search terms, CPA diagnosis</text>
+<text x="28" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#45403A">and campaign builds.</text>
+<line x1="28" y1="168" x2="592" y2="168" stroke="#DCD5C9"/>
+<text x="28" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#6E675E">npx skills add pengirlchetna/<tspan fill="#A03A22">google-ads-skills</tspan></text>
+<circle cx="584" cy="188" r="4" fill="#A03A22"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
