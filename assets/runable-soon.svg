@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="30" viewBox="0 0 330 30" role="img" aria-label="something cool is coming soon">
+  <rect width="330" height="30" rx="15" fill="#14141F"/>
+  <circle cx="18" cy="15" r="5" fill="#FF6B2C">
+    <animate attributeName="opacity" values="1;0.15;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="32" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#F4F4F8">something cool is coming soon</text>
+  <rect x="279" y="8" width="8" height="15" rx="1" fill="#FF6B2C">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

@@ -19,6 +19,7 @@ I build GTM like an engineer: signal-based outbound, paid acquisition, SEO, AEO 
 
 | Where | Result |
 |---|---|
+| **Runable** · GTM Lead | <img src="assets/runable-soon.svg" height="26" alt="something cool is coming soon"> |
 | **Bulba** · Head of Growth | $6.3K → $250K MRR (40x) as sole growth hire, then growth team lead |
 | **Bulba** · outbound | Instagram DM system across 30 accounts: 10% reply, 87% of replies booked, 8.7% cold-to-demo, 10-12 demos a day |
 | **Bulba** · outbound | Signal-based pipeline (hiring signals + Meta Ad Library data): 1,200 personalised emails a day |
@@ -50,13 +51,13 @@ One command installs a pack into your agent: `npx skills add pengirlchetna/<pack
 
 | Skill | The job it does |
 |---|---|
-| [`technical-seo-check`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/technical-seo-check) | Crawls a site the way Google and AI engines do, probes 14 AI crawlers against a browser control, and returns two scores plus fixes ranked by impact × reach ÷ effort |
+| [`technical-seo-check`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/technical-seo-check) | Starts from the pages that make money, walks five gates (reach, render, index, page quality, speed), probes search and AI bots against a browser control, and hands a developer a tiered fix list |
 | [`ai-visibility-audit`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/ai-visibility-audit) | Asks ChatGPT, Perplexity, Gemini, Claude and AI Overviews your buyers' questions 3+ times each, and shows who gets named and why |
 | [`citation-source-gaps`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/citation-source-gaps) | Finds the lists, threads and review sites AI answers cite that leave you out |
 | [`cpa-spike-diagnosis`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/cpa-spike-diagnosis) | "CPA went up": splits the rise into CPM, CTR and CVR with shares that add to 100% |
 | [`google-search-terms`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/google-search-terms) | Waste themes, negative lists ready to paste, new exact-match winners, PMax brand leakage |
 | [`ab-test-planner`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/ab-test-planner) | Correct sample sizes and reads, and an honest no when your traffic can't support a test |
-| [`programmatic-seo`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/programmatic-seo) | Pages at scale from your own data, using the plays behind Zapier, Clay, Gamma and Mintlify |
+| [`programmatic-seo`](https://github.com/pengirlchetna/growth-skills/tree/main/skills/programmatic-seo) | Pages at scale from data you already own: seven page patterns, a fit check and a rollout with kill rules |
 
 Plain Python does the maths (sample sizes, CPA splits, budget checks, crawl probes) with nothing to install.
 
