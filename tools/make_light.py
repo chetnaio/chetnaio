@@ -91,7 +91,7 @@ for repo, title, l1, l2, chip, glyph in packs:
 <text x="588" y="56" text-anchor="end" font-family="{SANS}" font-size="15" fill="{MUTED}">{chip}</text>
 <text x="32" y="98" font-family="{SANS}" font-size="17" fill="#4A453F">{esc(l1)}</text>
 <text x="32" y="122" font-family="{SANS}" font-size="17" fill="#4A453F">{esc(l2)}</text>
-<text x="32" y="160" font-family="{MONO}" font-size="13.5" fill="{MUTED}">npx skills add pengirlchetna/<tspan fill="{RUST}">{repo}</tspan></text>
+<text x="32" y="160" font-family="{MONO}" font-size="13.5" fill="{MUTED}">npx skills add chetnaio/<tspan fill="{RUST}">{repo}</tspan></text>
 </svg>''')
 
 # 4. divider ---------------------------------------------------------------------
