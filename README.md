@@ -40,18 +40,21 @@ Open-source agent skills for Claude, Cursor, Codex and Runable. Tap one, install
 
 <p align="center">
 <a href="https://github.com/pengirlchetna/gtm-engineering-skills"><img src="assets/light/pack-gtm-engineering-skills.svg" width="49%" alt="GTM engineering skills: signal-based lead lists, cold email, DM outreach, tracking, attribution and GTM stack audits"></a>
+<a href="https://github.com/pengirlchetna/open-source-gtm-skills"><img src="assets/light/pack-open-source-gtm-skills.svg" width="49%" alt="Open-source GTM skills: scrape, research, check hiring, score, write and send outbound on Crawl4AI, Firecrawl, Browser Use, Qdrant, LiteLLM, n8n and Postal"></a>
+</p>
+<p align="center">
 <a href="https://github.com/pengirlchetna/creative-ugc-engineering-skills"><img src="assets/light/pack-creative-ugc-engineering-skills.svg" width="49%" alt="Creative and UGC engineering skills: UGC strategy briefs, hook research, creator outreach, creative test plans, AI avatar video and reel QA"></a>
-</p>
-<p align="center">
 <a href="https://github.com/pengirlchetna/aeo-skills"><img src="assets/light/pack-aeo-skills.svg" width="49%" alt="AEO skills: get cited by ChatGPT, Perplexity, Gemini and AI Overviews"></a>
+</p>
+<p align="center">
 <a href="https://github.com/pengirlchetna/seo-skills"><img src="assets/light/pack-seo-skills.svg" width="49%" alt="SEO skills: keyword plans, content briefs, programmatic SEO, technical SEO checks"></a>
-</p>
-<p align="center">
 <a href="https://github.com/pengirlchetna/google-ads-skills"><img src="assets/light/pack-google-ads-skills.svg" width="49%" alt="Google Ads skills: audits, search terms, CPA diagnosis, campaign builds"></a>
-<a href="https://github.com/pengirlchetna/meta-ads-skills"><img src="assets/light/pack-meta-ads-skills.svg" width="49%" alt="Meta Ads skills: audits, campaign builds, creative testing, fatigue checks"></a>
 </p>
 <p align="center">
+<a href="https://github.com/pengirlchetna/meta-ads-skills"><img src="assets/light/pack-meta-ads-skills.svg" width="49%" alt="Meta Ads skills: audits, campaign builds, creative testing, fatigue checks"></a>
 <a href="https://github.com/pengirlchetna/cro-skills"><img src="assets/light/pack-cro-skills.svg" width="49%" alt="CRO skills: positioning, landing page audits, A/B test maths"></a>
+</p>
+<p align="center">
 <a href="https://github.com/pengirlchetna/growth-skills"><img src="assets/light/pack-growth-skills.svg" width="49%" alt="Growth skills: every AEO, SEO, Google Ads, Meta Ads and CRO skill in one install"></a>
 </p>
 

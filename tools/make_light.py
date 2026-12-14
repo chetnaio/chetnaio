@@ -75,6 +75,7 @@ save("proof", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200"
 # 3. pack cards ------------------------------------------------------------------
 packs = [
  ("gtm-engineering-skills", "GTM engineering", "Signal-based lead lists, cold email, DMs,", "tracking, attribution and stack audits.", "10 skills", "◎"),
+ ("open-source-gtm-skills", "Open-source GTM", "Scrape, research, check hiring, score, write", "and send on tools you own. Free stack.", "11 skills", "⚙"),
  ("creative-ugc-engineering-skills", "Creative & UGC engineering", "UGC briefs, hooks from Reddit and ad libraries,", "creator outreach, avatar video and reel QA.", "10 skills", "▶"),
  ("aeo-skills", "AEO", "Get named and cited by ChatGPT,", "Perplexity, Gemini and AI Overviews.", "6 skills", "✦"),
  ("seo-skills", "SEO", "Keyword plans, content briefs,", "programmatic SEO and technical checks.", "6 skills", "⌕"),
