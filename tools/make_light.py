@@ -74,15 +74,15 @@ save("proof", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200"
 
 # 3. pack cards ------------------------------------------------------------------
 packs = [
- ("gtm-engineering-skills", "GTM engineering", "Signal-based lead lists, cold email, DMs,", "tracking, attribution and stack audits.", "10 skills", "◎"),
- ("open-source-gtm-skills", "Open-source GTM", "Scrape, research, check hiring, score, write", "and send on tools you own. Free stack.", "11 skills", "⚙"),
- ("creative-ugc-engineering-skills", "Creative & UGC engineering", "UGC briefs, hooks from Reddit and ad libraries,", "creator outreach, avatar video and reel QA.", "10 skills", "▶"),
- ("aeo-skills", "AEO", "Get named and cited by ChatGPT,", "Perplexity, Gemini and AI Overviews.", "6 skills", "✦"),
- ("seo-skills", "SEO", "Keyword plans, content briefs,", "programmatic SEO and technical checks.", "6 skills", "⌕"),
- ("google-ads-skills", "Google Ads", "Audits, search terms, CPA diagnosis", "and campaign builds.", "7 skills", "G"),
- ("meta-ads-skills", "Meta Ads", "Audits, campaign builds, creative", "testing and fatigue checks.", "9 skills", "∞"),
- ("cro-skills", "CRO", "Positioning, landing pages, A/B test", "maths and social post scoring.", "6 skills", "↗"),
- ("growth-skills", "Growth (all-in-one)", "AEO, SEO, Google, Meta and CRO", "in a single install.", "one install", "★"),
+ ("pipeline-on-autopilot", "Pipeline on autopilot", "Signal-based lead lists, cold email, DMs,", "tracking, attribution and stack audits.", "10 skills", "◎"),
+ ("gtm-stack-for-80-bucks", "GTM stack for 80 bucks", "Scrape, research, check hiring, score, write", "and send on tools you own. Free stack.", "11 skills", "⚙"),
+ ("ugc-ad-factory", "UGC ad factory", "UGC briefs, hooks from Reddit and ad libraries,", "creator outreach, avatar video and reel QA.", "10 skills", "▶"),
+ ("get-cited-by-chatgpt", "Get cited by ChatGPT", "Get named and cited by ChatGPT,", "Perplexity, Gemini and AI Overviews.", "6 skills", "✦"),
+ ("outrank-anyone", "Outrank anyone", "Keyword plans, content briefs,", "programmatic SEO and technical checks.", "6 skills", "⌕"),
+ ("google-ads-autopilot", "Google Ads autopilot", "Audits, search terms, CPA diagnosis", "and campaign builds.", "7 skills", "G"),
+ ("meta-ads-autopilot", "Meta Ads autopilot", "Audits, campaign builds, creative", "testing and fatigue checks.", "9 skills", "∞"),
+ ("fix-my-landing-page", "Fix my landing page", "Positioning, landing pages, A/B test", "maths and social post scoring.", "6 skills", "↗"),
+ ("one-person-marketing-team", "One-person marketing team", "AEO, SEO, Google, Meta and CRO", "in a single install.", "one install", "★"),
 ]
 for repo, title, l1, l2, chip, glyph in packs:
     save(f"pack-{repo}", f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" width="620" height="190">
