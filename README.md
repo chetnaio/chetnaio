@@ -43,11 +43,11 @@ Open-source agent skills for Claude, Cursor, Codex and Runable. Tap one, install
 <a href="https://github.com/chetnaio/gtm-stack-for-80-bucks"><img src="assets/light/pack-gtm-stack-for-80-bucks.svg" width="49%" alt="Open-source GTM skills: scrape, research, check hiring, score, write and send outbound on Crawl4AI, Firecrawl, Browser Use, Qdrant, LiteLLM, n8n and Postal"></a>
 </p>
 <p align="center">
-<a href="https://github.com/chetnaio/ugc-ad-factory"><img src="assets/light/pack-ugc-ad-factory.svg" width="49%" alt="Creative and UGC engineering skills: UGC strategy briefs, hook research, creator outreach, creative test plans, AI avatar video and reel QA"></a>
+<a href="https://github.com/chetnaio/ugc-ad-factory"><img src="assets/light/pack-ugc-ad-factory.svg" width="49%" alt="Creative and UGC engineering skills: UGC strategy briefs, hook research, creator outreach, creative test plans, thumbnails, still-to-reel motion, AI avatar video and reel QA"></a>
 <a href="https://github.com/chetnaio/get-cited-by-chatgpt"><img src="assets/light/pack-get-cited-by-chatgpt.svg" width="49%" alt="AEO skills: get cited by ChatGPT, Perplexity, Gemini and AI Overviews"></a>
 </p>
 <p align="center">
-<a href="https://github.com/chetnaio/outrank-anyone"><img src="assets/light/pack-outrank-anyone.svg" width="49%" alt="SEO skills: keyword plans, content briefs, programmatic SEO, technical SEO checks"></a>
+<a href="https://github.com/chetnaio/outrank-anyone"><img src="assets/light/pack-outrank-anyone.svg" width="49%" alt="SEO skills: keyword plans, content briefs, programmatic SEO, local SEO grid, technical SEO checks"></a>
 <a href="https://github.com/chetnaio/google-ads-autopilot"><img src="assets/light/pack-google-ads-autopilot.svg" width="49%" alt="Google Ads skills: audits, search terms, CPA diagnosis, campaign builds"></a>
 </p>
 <p align="center">
